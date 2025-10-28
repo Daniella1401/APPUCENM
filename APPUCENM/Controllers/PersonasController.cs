@@ -1,11 +1,10 @@
-﻿using APPUCENM.Models;
-using SQLite;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
+using SQLite;
+using APPUCENM.Models;
 
 namespace APPUCENM.Controllers
 {
@@ -42,16 +41,20 @@ namespace APPUCENM.Controllers
             }
         }
 
+
+        // GET
         public async Task<List<Models.Personas>> GetListaPersonas()
         {
             return await _connection.Table<Models.Personas>().ToListAsync();
         }
 
+        //GET
         public async Task<Models.Personas> GetPersona(int pid)
         {
             return await _connection.Table<Models.Personas>().Where(i => i.Id == pid).FirstOrDefaultAsync();
         }
 
+        //DELETE
         public async Task<int> EliminarPersona(Models.Personas personas)
         {
             return await _connection.DeleteAsync(personas);
@@ -59,3 +62,4 @@ namespace APPUCENM.Controllers
 
     }
 }
+

@@ -5,6 +5,12 @@
              Title="PageInit">
     <VerticalStackLayout>
 
+        <Image x:Name="foto" WidthRequest="200" HeightRequest="200" BackgroundColor="BlueViolet"/>
+        <Button x:Name="btnfoto" Text="Tomar Foto" Clicked="btnfoto_Clicked"
+                Margin="50,20,50,20"    
+                BackgroundColor="AliceBlue" />
+
+
         <Entry x:Name="nombres" 
           Placeholder="Nombres del Empleado" 
           Keyboard="Text"
@@ -35,13 +41,13 @@
           HeightRequest="50"
           />
 
-            <Entry x:Name="correo" 
+        <Entry x:Name="correo" 
            Placeholder="Correo del Empleado" 
            Keyboard="Email"
            TextColor="Navy"
            PlaceholderColor="BlueViolet"
            HeightRequest="50"
-           />   
+           />
 
         <Button x:Name="btnprocesar" 
            Text="Agregar Empleado"
